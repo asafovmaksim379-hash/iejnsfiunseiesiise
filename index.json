@@ -1,0 +1,23 @@
+[
+  {
+    "id": "guard",
+    "name": "Страж",
+    "size": 1454,
+    "sha1": "48a531893da166075cf1f499da0493a2c5e12c93",
+    "version": 1
+  },
+  {
+    "id": "ghost",
+    "name": "Призрак",
+    "size": 1447,
+    "sha1": "b6120d9271ce582037ebb5ddb951e342d0eeaeaa",
+    "version": 1
+  },
+  {
+    "id": "cyber",
+    "name": "Кибер",
+    "size": 1363,
+    "sha1": "911003eab8c545bfded0b3d48ec7a80f023d144d",
+    "version": 1
+  }
+]
