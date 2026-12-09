@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "rabbit",
+    "name": "CrazyRabbit",
+    "size": 2275,
+    "sha1": "95a87ac1dc354633d91495acb8e387cdd3c20585",
+    "version": 1
+  },
+  {
+    "id": "freddy",
+    "name": "FreddyBear",
+    "size": 15447,
+    "sha1": "a5ae90f473ed978608d1e466543ee2b04ae0a8a7",
+    "version": 1
+  },
+  {
+    "id": "tung",
+    "name": "TungTungSahur",
+    "size": 6639,
+    "sha1": "6abf1882daa48b5316f88266c5eab0ad399a0bff",
+    "version": 1
+  },
+  {
+    "id": "inkdemon",
+    "name": "InkDemon",
+    "size": 2216,
+    "sha1": "9e8c7a0d2f890f6be6b4c859443a580228f933a7",
+    "version": 1
+  }
+]
