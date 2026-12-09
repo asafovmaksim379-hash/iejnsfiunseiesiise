@@ -2,29 +2,29 @@
   {
     "id": "rabbit",
     "name": "CrazyRabbit",
-    "size": 2247,
-    "sha1": "ecb3b05a1849843d2b304dd4ecba90392674cf95",
+    "size": 2215,
+    "sha1": "3cc3981c6c9124695f557fdae90d4b18721d5307",
     "version": 1
   },
   {
     "id": "freddy",
     "name": "FreddyBear",
-    "size": 15439,
-    "sha1": "3b9a7ece7de23e93f246d806d2314ae600d2ae01",
+    "size": 15214,
+    "sha1": "9cd22e0dda5e793a76493baa60de487ce189c3c0",
     "version": 1
   },
   {
     "id": "tung",
     "name": "TungTungSahur",
-    "size": 6639,
-    "sha1": "61bb6007b8781bc43dd15d507860b03c75f4d359",
+    "size": 6512,
+    "sha1": "2c8c9b36745fb79926fd0d8bf2135a575298665e",
     "version": 1
   },
   {
     "id": "inkdemon",
     "name": "InkDemon",
-    "size": 2216,
-    "sha1": "a36a7347c0df0e4a282d207e91eebe759b1ec061",
+    "size": 2177,
+    "sha1": "f327e1d7b9489f790f3e5b452911fbbae6c65d55",
     "version": 1
   }
 ]
